@@ -16,7 +16,7 @@ In the first week, we discussed the main topics of the project. The topics were:
 
 > Jasim is the researcher 
 
-> Edison is the repo master
+> Eridon is the repo master
 
 - We decided on a name for our group. The name is Runtime Terror.
 - We thought of a backup plan in case someone is not advancing
