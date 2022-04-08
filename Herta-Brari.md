@@ -2,7 +2,7 @@
 
 In the first week, we discussed the main topics of the project. The topics were:
 
-- The main ideas for the project; each member suggested a project (Bus Management System, Hotel Management System, E-Parking, Albanian Manager, E-Waiter, Online Election System) and we decided that the best idea was the Bus  Management System.
+- The main ideas for the project; each member suggested a project (Transport Management System, Hotel Management System, E-Parking, Albanian Manager, E-Waiter, Online Election System) and we decided that the best idea was the Transport Management System.
 - We decided to use WhatsApp to communicate with each other so I created a group with all the members.
 - The programming languages we will use. We decided to mainly use JavaScript and Python as well as other languages that we will be deciding later on.
 - We discussed on the distribution of the work and as of now we decided:
