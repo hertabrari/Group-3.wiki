@@ -11,3 +11,5 @@ We also decided that out group leader was going to be Herta Brari and the idea o
  such as Epoka University.
 
 # WEEK 2
+
+During the second week I got assigned my role and I also got more familiarised with the gitHub page. In addition I participated in the discussion that our group made regarding the functionality of our page and we got to lay out our individual ideas.
