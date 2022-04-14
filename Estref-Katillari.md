@@ -1,6 +1,7 @@
 # WEEK 2
 
-During the second week I got assigned my role and I also got more familiarised with the gitHub page. In addition I participated in the discussion that our group made regarding the functionality of our page and we got to lay out our individual ideas. Later on during the week I had to make out first draft of the Use Case Diagrams for our system.
+During the second week I got assigned my role and I also got more familiarised with the gitHub page. In addition I participated in the discussion that our group made regarding the functionality of our page and we got to lay out our individual ideas. 
+Later on during the week I had to make out first draft of the Use Case Diagrams for our system and how different users such as the students, bus drivers, staff members, guest e.t.c were going to use the website. During this process 
 
 
 # WEEK 1
