@@ -20,7 +20,7 @@ In the first week, we discussed the main topics of the project. The topics were:
 
 - We decided on a name for our group. The name is Runtime Terror.
 - We thought of a backup plan in case someone is not advancing
-- The day, place, and time we are going to meet. We decided to meet every Saturday morning in Tirana.
+- The day, place, and time we are going to meet. We decided to meet every Thursday at Epoka's cafeteria and every Saturday morning in Tirana.
 
 What I personally did this week was:
 
