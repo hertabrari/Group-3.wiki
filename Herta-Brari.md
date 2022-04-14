@@ -36,7 +36,7 @@ In the second week, we had two meetings, one on Saturday and the other on Thursd
 
 We talked about the assignment for this week that was the project requirements. We did some research on the internet and with the help of the book of this course (Software Engineering, 10th Edition by Ian Sommerville) we were able to set the work straight.
 
-*Joni drew some basic sketches for Student use-flow in the software, 
+* Joni drew some basic sketches for Student use-flow in the software, 
 * Estref drew the use case diagrams, 
 * Adri and Jasim will see in more detail the documentation of the languages we will use 
 * Eridon will take care of the GitHub page as the repo master
