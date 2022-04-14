@@ -1,3 +1,15 @@
+# WEEK 2
+
+In week 2, I got more experience about the program by discussing some new details about this software. I also raised my first doubts for some parts which I thought that might be difficult to achieve but we will see in other weeks if they are going to be accomplished or not.
+
+To be more concrete about this week I requested to do some sketches on how the Student will use this web application and in later days, will continue with other members like Admin, Driver and Staff. So, what I did this week:
+
+
+* Raise concerns about some features
+* Draw some basic sketches for Student use-flow in the software
+ 
+
+
 # WEEK 1
 
 For this week, I was presented to my new teammates and understood the idea of the project. The project was decided after some discussions and in this part we saw our points of view of each other, how any of us would give his contribution. Then, by some tutorials I learned some GitHub basic concepts and this will give me more familiarity in the future with this tool. Also what I did was to search about the best technologies which we may use for this specific topic (Epoka Transport Management System). This week hadn't much more to be analyzed but the most important thing was to discuss and decide for the project that we will have to build. To summarize:
