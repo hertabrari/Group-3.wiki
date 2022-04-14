@@ -9,3 +9,5 @@ During the first week I had to decide on the nature of the project I would like 
 
 We also decided that out group leader was going to be Herta Brari and the idea of the project was going to be a a management system for the bus transportation and the parking space of a building or institution
  such as Epoka University.
+
+# WEEK 2
