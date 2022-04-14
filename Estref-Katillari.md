@@ -1,3 +1,8 @@
+# WEEK 2
+
+During the second week I got assigned my role and I also got more familiarised with the gitHub page. In addition I participated in the discussion that our group made regarding the functionality of our page and we got to lay out our individual ideas. Later on during the week I had to make out first draft of the Use Case Diagrams for our system.
+
+
 # WEEK 1
 
 
@@ -7,9 +12,4 @@ During the first week I had to decide on the nature of the project I would like 
 2. A website to manage the parking lot of a shopping centre or other building
 3. A management system for a company made for the employees to help them check their shifts, amount of work hours they have done etc
 
-We also decided that out group leader was going to be Herta Brari and the idea of the project was going to be a a management system for the bus transportation and the parking space of a building or institution
- such as Epoka University.
-
-# WEEK 2
-
-During the second week I got assigned my role and I also got more familiarised with the gitHub page. In addition I participated in the discussion that our group made regarding the functionality of our page and we got to lay out our individual ideas.
+We also decided that out group leader was going to be Herta Brari and the idea of the project was going to be a a management system for the bus transportation and the parking space of a building or institution such as Epoka University.
