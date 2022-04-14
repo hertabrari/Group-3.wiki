@@ -27,3 +27,5 @@ What I personally did this week was:
 - I created a Github account and a repository for our group.
 - I added all the members as collaborators of this repository.
 - I took notes of all the ideas and problems each member had so that in the later weeks I can distribute the work in the most effective way. 
+
+# WEEK 2
