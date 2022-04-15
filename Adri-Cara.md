@@ -1,1 +1,16 @@
-# WEEK 1
+# Week 1
+
+During this first week, I began the work on the project by firstly giving some ideas about what I think would be the best option for the nature of the project including 2-3 project topics I presented to my group. These ideas were based on identifying some problems that we actually experience daily.  
+My main ideas were:
+1. Bus Management System – Based on Epoka University transport system which I think would require some changes to be better.
+2. Football Fantasy app for Albanian Superleague.
+3. Online Election System.
+4. Hotel Management System – Based on my own experience.
+After discussing in the group, we actually decided one of these ideas: Bus Management System, but with bigger approach including all the transportation system for a university. We chose our leader would be Herta Brari and gave some draft ideas about the approach we would use to achieve the best solution for this project.
+
+# Week 2
+
+During this week we had another meeting where the leader assigned the roles and now I have the role of  “Client Representative”. We discussed by focusing more on the details and we worked on the project requirements. Along the week I got more familiarized with the languages we will use on the project and started making some sketches to have a better idea of how the app would work. So in conclusion:
+* I gave some ideas about the concerns we had about some of the features.
+* I saw some approaches on the languages we will use(Python, Django, Javascript etc.).
+* I talked with some representatives of the transportation system in Epoka University.
