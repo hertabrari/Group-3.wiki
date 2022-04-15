@@ -9,3 +9,8 @@ My main ideas were:
 After discussing in the group, we actually decided one of these ideas: Bus Management System, but with bigger approach including all the transportation system for a university. We chose our leader would be Herta Brari and gave some draft ideas about the approach we would use to achieve the best solution for this project.
 
 # Week 2
+
+During this week we had another meeting where the leader assigned the roles and now I have the role of  “Client Representative”. We discussed by focusing more on the details and we worked on the project requirements. Along the week I got more familiarized with the languages we will use on the project and started making some sketches to have a better idea of how the app would work. So in conclusion:
+* I gave some ideas about the concerns we had about some of the features.
+* I saw some approaches on the languages we will use(Python, Django, Javascript etc.).
+* I talked with some representatives of the transportation system in Epoka University.
