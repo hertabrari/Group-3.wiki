@@ -40,3 +40,15 @@ We talked about the assignment for this week that was the project requirements. 
 * Estref drew the use case diagrams, 
 * Adri and Jasim will see in more detail the documentation of the languages we will use 
 * Eridon will take care of the GitHub page as the repo master
+
+# WEEK 3
+During the third week, we had two meetings just like in the second week. We discussed the Requirements Document and distributed the work between members in a way we thought was the most efficient. As we pointed out some of the main requirements for the project, we understood that some of them conflicted with each other, therefore we made some changes and added other features. 
+
+For the tasks assigned, we decided that:
+* Herta took care of the Executive Summary
+* Eridon and Jasim worked on Product/Service Description 
+> (Jasim with product context and user characteristics, and Eridon with assumptions, constraints, and dependencies)
+* Adri and Joni worked on Requirements 
+> (Joni on Functional Requirements and Adri on Non-Functional Requirements)
+* Estref worked on User Scenarios or Use Cases.
+
