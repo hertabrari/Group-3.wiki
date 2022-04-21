@@ -1,1 +1,1 @@
-See Herta Brari Wiki
+Go to Herta's Wiki.
