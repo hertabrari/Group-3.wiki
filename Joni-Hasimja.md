@@ -1,10 +1,12 @@
 # WEEK 3
 
 In this week I was assigned to complete a part of the Requirements Specification document. More precisely:
+
 * Functional requirements in the provided document by giving some of the most important points of the system.
 * During the meeting was done a review and discussion of use cases, as well as all conceivable user interactions.
 * These discussion made a clearer point of view of the system.
 * I also learned in the lecture about the Requirements Engineering and its most important concepts.
+* Another thing I did was to see how the prototypes are done and learned how to use Justinmind program for doing them. On the upcoming weeks will generate more designs on how the application will look like.
 
 # WEEK 2
 
