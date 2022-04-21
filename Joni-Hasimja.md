@@ -1,3 +1,11 @@
+# WEEK 3
+
+In this week I was assigned to complete a part of the Requirements Specification document. More precisely:
+* Functional requirements in the provided document by giving some of the most important points of the system.
+* During the meeting was done a review and discussion of use cases, as well as all conceivable user interactions.
+* These discussion made a clearer point of view of the system.
+* I also learned in the lecture about the Requirements Engineering and its most important concepts.
+
 # WEEK 2
 
 In week 2, I got more experience about the program by discussing some new details about this software. I also raised my first doubts for some parts which I thought that might be difficult to achieve but we will see in other weeks if they are going to be accomplished or not.
