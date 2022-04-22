@@ -15,5 +15,3 @@ During this week we had another meeting where the leader assigned the roles and 
 * I saw some approaches on the languages we will use(Python, Django, Javascript etc.).
 * I talked with some representatives of the transportation system in Epoka University.
 
-#Week 3
-This week I completed the non-functional requirements of the project with some changes still to be done on this part.
