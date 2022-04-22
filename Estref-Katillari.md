@@ -1,13 +1,14 @@
 # WEEK 3
 
-I had to complete the UC Table which ended up being almost 12 pages of documentation but there are still some changes to be made. We continued our discussion regarding the project requirements and I participated by giving my input and ideas on what we can add to our project to make it better. All these changes are and will be reflected on my UC table. 
+After learning during our lectures for different diagrams and how to create use cases I had to complete the UC Table which ended up being almost 12 pages of documentation but there are still some changes to be made. We continued our discussion regarding the project requirements and I participated by giving my input and ideas on what we can add to our project to make it better. All these changes are and will be reflected on my UC table. 
+During the creation of the UC table I got to familiarise with different concepts such as Actors, Dependencies e.t.c 
 
 # WEEK 2
 
 During the second week I got assigned my role and I also got more familiarised with the gitHub page. 
 In addition I participated in the discussion that our group made regarding the functionality of our page and we got to lay out our individual ideas. 
 Later on during the week I had to make out first draft of the Use Case Diagrams for our system and how different users such as the students, bus drivers, staff members, guest e.t.c were going to use the website. During this process there were some uncertainties left to be resolved on the upcoming weeks.
-Continuing our discussion we also decided on using Python/Django framework for back-end and 
+Continuing our discussion we also decided on using Python/Django framework for our back-end and HTML5, CSS3, Javascript and frameworks such as Bootstrap or jQuery for the client side of the application. SQLite will be used as Database Management System.
 
 # WEEK 1
 
