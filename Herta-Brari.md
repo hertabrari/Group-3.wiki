@@ -1,3 +1,28 @@
+# WEEK 3
+During the third week, we had two meetings just like in the second week. We discussed the Requirements Document and distributed the work between members in a way we thought was the most efficient. As we pointed out some of the main requirements for the project, we understood that some of them conflicted with each other, therefore we made some changes and added other features. 
+
+For the tasks assigned, we decided that:
+* Herta took care of the Executive Summary
+* Eridon and Jasim worked on Product/Service Description 
+> (Jasim with product context and user characteristics, and Eridon with assumptions, constraints, and dependencies)
+* Adri and Joni worked on Requirements 
+> (Joni on Functional Requirements and Adri on Non-Functional Requirements)
+* Estref worked on User Scenarios or Use Cases.
+
+# WEEK 2
+In the second week, we had two meetings, one on Saturday and the other on Thursday, and during this meeting, we discussed the assignment that was given to us. We clarified some issues we pointed out during the lecture about how the system will actually work. After clearing things out, we decided on the languages we were going to use. 
+* Backend: Python and Django Framework. 
+* Frontend: HTML, CSS, JavaScript and Figma. 
+* Database: SQlite.
+
+We talked about the assignment for this week that was the project requirements. We did some research on the internet and with the help of the book of this course (Software Engineering, 10th Edition by Ian Sommerville) we were able to set the work straight.
+
+* Joni drew some basic sketches for Student use-flow in the software, 
+* Estref drew the use case diagrams, 
+* Adri and Jasim will see in more detail the documentation of the languages we will use 
+* Eridon will take care of the GitHub page as the repo master
+
+
 # WEEK 1
 
 In the first week, we discussed the main topics of the project. The topics were:
@@ -27,28 +52,3 @@ What I personally did this week was:
 - I created a Github account and a repository for our group.
 - I added all the members as collaborators of this repository.
 - I took notes of all the ideas and problems each member had so that in the later weeks I can distribute the work in the most effective way. 
-
-# WEEK 2
-In the second week, we had two meetings, one on Saturday and the other on Thursday, and during this meeting, we discussed the assignment that was given to us. We clarified some issues we pointed out during the lecture about how the system will actually work. After clearing things out, we decided on the languages we were going to use. 
-* Backend: Python and Django Framework. 
-* Frontend: HTML, CSS, JavaScript and Figma. 
-* Database: SQlite.
-
-We talked about the assignment for this week that was the project requirements. We did some research on the internet and with the help of the book of this course (Software Engineering, 10th Edition by Ian Sommerville) we were able to set the work straight.
-
-* Joni drew some basic sketches for Student use-flow in the software, 
-* Estref drew the use case diagrams, 
-* Adri and Jasim will see in more detail the documentation of the languages we will use 
-* Eridon will take care of the GitHub page as the repo master
-
-# WEEK 3
-During the third week, we had two meetings just like in the second week. We discussed the Requirements Document and distributed the work between members in a way we thought was the most efficient. As we pointed out some of the main requirements for the project, we understood that some of them conflicted with each other, therefore we made some changes and added other features. 
-
-For the tasks assigned, we decided that:
-* Herta took care of the Executive Summary
-* Eridon and Jasim worked on Product/Service Description 
-> (Jasim with product context and user characteristics, and Eridon with assumptions, constraints, and dependencies)
-* Adri and Joni worked on Requirements 
-> (Joni on Functional Requirements and Adri on Non-Functional Requirements)
-* Estref worked on User Scenarios or Use Cases.
-
