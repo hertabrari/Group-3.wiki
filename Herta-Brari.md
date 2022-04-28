@@ -1,5 +1,5 @@
 # WEEK 4
-
+In the fourth week, we worked with the diagrams of our software. We looked through the use cases and made some changes to the requirements document. All of us decided to use an application prototyping platform called Proto.io to design the prototype of the pages of the software. Our teacher recommended another prototyping tool called Figma, with which we will work in the next week. 
 
 # WEEK 3
 During the third week, we had two meetings just like in the second week. We discussed the Requirements Document and distributed the work between members in a way we thought was the most efficient. As we pointed out some of the main requirements for the project, we understood that some of them conflicted with each other, therefore we made some changes and added other features. 
