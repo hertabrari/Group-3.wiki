@@ -18,3 +18,6 @@ During this week we had another meeting where the leader assigned the roles and 
 
 # Week 3
 This week I completed the non-functional requirements of the project with some changes still to be done on this part.
+
+# Week 4
+I continued working on non-functional requirements of the project, especially with the Organizational Requirements. I also did some changes on other requirements as some new things came to our knowledge by discussing about the project.
