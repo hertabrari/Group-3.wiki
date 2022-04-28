@@ -1,3 +1,6 @@
+# WEEK 4
+
+
 # WEEK 3
 During the third week, we had two meetings just like in the second week. We discussed the Requirements Document and distributed the work between members in a way we thought was the most efficient. As we pointed out some of the main requirements for the project, we understood that some of them conflicted with each other, therefore we made some changes and added other features. 
 
