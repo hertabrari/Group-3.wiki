@@ -1,7 +1,6 @@
 # WEEK 4
 
-For week 4, I learned more about some diagrams that are vital while dealing with software engineering, more specifically the sequence and activity diagrams. Most of the time was spent doing some research on how these diagrams are drawn and its main concepts. For this week are not generated too much diagrams but in the next days I will post for every situation as requested.
-
+For the fourth week, I learned more about some diagrams that are vital while dealing with software engineering, more specifically the sequence and activity diagrams. Most of the time was spent doing some research on how these diagrams are drawn and its main concepts. For this week are not generated too much diagrams but in the next days I will post for every situation as requested.
 
 # WEEK 3
 
