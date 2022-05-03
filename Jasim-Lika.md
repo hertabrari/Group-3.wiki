@@ -1,6 +1,13 @@
+# WEEK 4
+
+For the fourth week, I learned more about some diagrams that are vital while dealing with software engineering, more specifically the flow diagrams. Most of the time was spent doing some research on how these diagrams are drawn and their main concepts. For this week are not generated too many diagrams but in the next few days, I will post for every situation as requested.
+
+
+
+
 # WEEK 3
 
-In this week I was assigned to complete a part of the Requirements Specification document. More precisely:
+This week I was assigned to complete a part of the Requirements Specification document. More precisely:
 
 * Functional requirements in the provided document by giving some of the most important points of the system.
 * During the meeting was done a review and discussion of use cases, as well as all conceivable user interactions.
