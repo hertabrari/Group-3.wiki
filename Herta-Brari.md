@@ -1,3 +1,11 @@
+# WEEK 5
+During the fifth week, we did more research on the types of diagrams and designed the first versions of each type of diagram. The work was distributed as follows:
+* Adri did Activity Diagrams
+* Estref did Use Case and ER diagram
+* Joni did Sequence Diagrams
+* Herta did State Diagrams
+* Jasim and Eridon did Data Flow
+
 # WEEK 4
 In the fourth week, we worked with the diagrams of our software. We looked through the use cases and made some changes to the requirements document. All of us decided to use an application prototyping platform called Proto.io to design the prototype of the pages of the software. Our teacher recommended another prototyping tool called Figma, with which we will work in the next week. Before designing the prototypes on the application platform, we designed some freehand sketches and the pictures are posted in the Sketches folder.
 
