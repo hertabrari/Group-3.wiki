@@ -1,3 +1,12 @@
+# WEEK 5
+
+This week I had to do the ERD for our project's database which contains a large  number of entities and attributes
+
+# WEEK 4
+
+During week 4 I had to do the sketches for the whole web app. During this process I had to think about all the aspects of our project and think of a well planned architechture
+
+
 # WEEK 3
 
 After learning during our lectures for different diagrams and how to create use cases I had to complete the UC Table which ended up being almost 12 pages of documentation but there are still some changes to be made. We continued our discussion regarding the project requirements and I participated by giving my input and ideas on what we can add to our project to make it better. All these changes are and will be reflected on my UC table. 
