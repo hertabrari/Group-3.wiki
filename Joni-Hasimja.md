@@ -1,3 +1,14 @@
+# WEEK 7
+
+After finishing the midterm's week, is not that easy to catch up where it was left. Since the time was not very promising, I fixed some specifications in the Requirements document which will be published in next days since even other team members will change their things. Another thing that I did was to ask the team about the idea, first steps of doing the coding part. There we discussed some concepts on how our software will be implemented. In upcoming weeks will be shared the class diagrams and hopefully first lines of codes.
+
+
+# MIDTERM WEEK
+
+# WEEK 5
+
+In this week, as the midterms are coming, I did not a huge work but anyhow I managed to complete 4 sequence diagrams which will probably be changed in future. Anyway the concept of these diagrams is clear but what I plan to modify is to make them more complex (situations are not that simple as shown in first diagrams) but as I said, will be improved in next weeks. So in general my main focus was concentrated towards the midterm exam.
+
 # WEEK 4
 
 For the fourth week, I learned more about some diagrams that are vital while dealing with software engineering, more specifically the sequence and activity diagrams. Most of the time was spent doing some research on how these diagrams are drawn and its main concepts. For this week are not generated too much diagrams but in the next days I will post for every situation as requested.
