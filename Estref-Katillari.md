@@ -1,3 +1,13 @@
+# WEEK 7
+
+During week 7 I started working on the UI design and familiarizing with the necessary tools
+
+
+# WEEK 6
+
+Midterm week
+
+
 # WEEK 5
 
 This week I had to do the ERD for our project's database which contains a large  number of entities and attributes
