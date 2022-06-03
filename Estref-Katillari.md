@@ -1,3 +1,7 @@
+# WEEK 8
+
+I had to start working on the class diagram of our project. During the creation of the class diagrams I had to think about the structure of our project so the diagram fully reflects
+
 # WEEK 7
 
 During week 7 I started working on the UI design and familiarizing with the necessary tools
