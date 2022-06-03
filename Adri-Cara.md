@@ -24,3 +24,6 @@ I continued working on non-functional requirements of the project, especially wi
 
 # Week 5
 During the fifth week, I did more research on the types of activities to prepare the work for the activity diagrams and designed the first versions of each type of diagram.
+
+# Week 6
+Midterm Week
