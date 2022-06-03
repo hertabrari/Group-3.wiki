@@ -21,3 +21,6 @@ This week I completed the non-functional requirements of the project with some c
 
 # Week 4
 I continued working on non-functional requirements of the project, especially with the Organizational Requirements. I also did some changes on other requirements as some new things came to our knowledge by discussing about the project.
+
+# Week 5
+During the fifth week, I did more research on the types of activities to prepare the work for the activity diagrams and designed the first versions of each type of diagram.
