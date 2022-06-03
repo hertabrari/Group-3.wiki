@@ -1,10 +1,10 @@
 # WEEK 8
 
-I had to start working on the class diagram of our project. During the creation of the class diagrams I had to think about the structure of our project so the diagram fully reflects
+I had to start working on the class diagram of our project. During the creation of the class diagrams I had to think about the structure of our project so the diagram fully reflects our idea. 
 
 # WEEK 7
 
-During week 7 I started working on the UI design and familiarizing with the necessary tools
+During week 7 I started working on the UI design and familiarizing with the necessary tools that I was going to work with on the latter weeks.
 
 
 # WEEK 6
@@ -14,11 +14,11 @@ Midterm week
 
 # WEEK 5
 
-This week I had to do the ERD for our project's database which contains a large  number of entities and attributes
+This week I had to do the ERD for our project's database which contains a large  number of entities and attributes and I had to figure out a way to make this large set of attributes as presentable, functional and efficient as possible.
 
 # WEEK 4
 
-During week 4 I had to do the sketches for the whole web app. During this process I had to think about all the aspects of our project and think of a well planned architechture
+During week 4 I had to do the sketches for the whole web app. During this process I had to think about all the aspects of our project and think of a well planned architecture that was also very efficient to the user.
 
 
 # WEEK 3
