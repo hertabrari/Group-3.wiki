@@ -27,3 +27,6 @@ During the fifth week, I did more research on the types of activities to prepare
 
 # Week 6
 Midterm Week
+
+# Week 7
+During the seventh week I continued working on the Activity Diagrams and completed what I think are the most profilic cases of activities for them. To be worked on again if something needs to be added.
