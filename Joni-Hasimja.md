@@ -1,3 +1,7 @@
+# WEEK 8
+
+For this week I worked with collaboration diagrams. To draw and struct them, it wasn't that hard because I did the sequence diagrams in the previous weeks. Since I had experience with sequence diagrams, this was just a new representation. So, I translated them into collaboration diagrams. In my next week I will start fixing some diagrams in order to provide a better documentation for the coding part. So this is what I plan to do for the upcoming week.
+
 # WEEK 7
 
 After finishing the midterm's week, is not that easy to catch up where it was left. Since the time was not very promising, I fixed some specifications in the Requirements document which will be published in next days since even other team members will change their things. Another thing that I did was to ask the team about the idea, first steps of doing the coding part. There we discussed some concepts on how our software will be implemented. In upcoming weeks will be shared the class diagrams and hopefully first lines of codes.
