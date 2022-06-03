@@ -1,3 +1,9 @@
+# WEEK 7
+The seventh week was the week after the midterm. Since during the previews week we did not do the usual lab class, we decided that this week we would revise our work from the start until now. We reviewed our project reports or the Requirement Document and the diagrams. Next week we are going to start with the coding phase of the project. Everything we decide will be posted here and in the weekly report.
+
+# WEEK 6
+MIDTERM WEEK
+
 # WEEK 5
 During the fifth week, we did more research on the types of diagrams and designed the first versions of each type of diagram. The work was distributed as follows:
 * Adri did Activity Diagrams
