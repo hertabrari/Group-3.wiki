@@ -1,3 +1,7 @@
+# WEEK 8
+During the eighth week, I worked with swimlane diagrams as well as with the frontend part of the project. I added the diagrams in a folder called Swimlane Diagrams. I uploaded a photo for each action taken by each user in the system. For example, students and guests can sign up by creating an account that is checked by the server and if valid, it is saved in the database. This is somehow the logic of every other diagram depending on what is requested in it. The coding part will be uploaded in the following week.
+Other members worked on different diagrams. Joni worked with collaboration diagrams, Estref with class diagram and data flow diagrams and so on.
+
 # WEEK 7
 The seventh week was the week after the midterm. Since during the previews week we did not do the usual lab class, we decided that this week we would revise our work from the start until now. We reviewed our project reports or the Requirement Document and the diagrams. Next week we are going to start with the coding phase of the project. Everything we decide will be posted here and in the weekly report.
 
