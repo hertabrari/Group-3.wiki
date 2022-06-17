@@ -1,10 +1,15 @@
 # WEEK 10
 
-During this week we had to finalise our work and I had to make quite a few changes to the requirements document because there were some mistakes done and some work left undone by other members.
+During the final week we had to finalise our work and I had to make quite a few changes to the requirements document because there were some mistakes done and some work not done by other members. I had to review all my diagrams once again and more importantly I had to finish wrapping up my code which was almost done by now. The work that I did during this project includes:
 
-# WEEk 9
+**1.** Use Case diagram
+**1.**
+**1.**
+**1.**
 
-During week 9 I focused on the coding part only. Using PHP I had to work on all the pages such as the sign up, sign in and each of the dashboards for all the users of our web app. This was a long process since 
+# WEEK 9
+
+During week 9 I focused on the coding part only. Using PHP I had to work on all the pages such as the sign up, sign in and each of the dashboards for all the users of our web app. This was a long process and I had to look and all the diagrams and make sure that they were reflected on our code.
 
 # WEEK 8
 
@@ -15,7 +20,7 @@ This week I had to do some changes to the class diagrams that I made the previou
 During week I worked on making the Class diagram. It was a lengthy process but it was a very crucial part of our project. In addition I also made the object diagram. I had to start by creating all the user classes and what information will they hold, the functions that each class will have and how these classes will interact with each other and the relationships that they have. This diagram and the object diagram painted a clearer picture regarding what our project would look like.
 
 
-# WMIDTERM WEEK
+# MIDTERM WEEK
 
 # WEEK 5
 
@@ -30,7 +35,7 @@ During week 4 I had to do the sketches for the whole web app. During this proces
 
 # WEEK 3
 
-After learning during our lectures for different diagrams and how to create use cases I had to complete the UC diagaram and the extended UC Table which ended up being almost 12 pages of documentation but there are still some changes to be made. We continued our discussion regarding the project requirements and I participated by giving my input and ideas on what we can add to our project to make it better. All these changes are and will be reflected on my UC table. 
+After learning during our lectures for different diagrams and how to create use cases I had to complete the Use Case diagarams and the extended UC Table which ended up being almost 12 pages of documentation but there are still some changes to be made. We continued our discussion regarding the project requirements and I participated by giving my input and ideas on what we can add to our project to make it better. All these changes are and will be reflected on my UC table. 
 During the creation of the UC table I got to familiarise with different concepts such as Actors, Dependencies e.t.c 
 
 # WEEK 2
