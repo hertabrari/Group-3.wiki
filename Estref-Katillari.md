@@ -2,10 +2,18 @@
 
 During the final week we had to finalise our work and I had to make quite a few changes to the requirements document because there were some mistakes done and some work not done by other members. I had to review all my diagrams once again and more importantly I had to finish wrapping up my code which was almost done by now. The work that I did during this project includes:
 
-**1.** Use Case diagram
-**1.**
-**1.**
-**1.**
+* Use Case diagram
+* Extended use case table
+* User case scenarios
+* ERD
+* RS
+* Class diagram
+* Object diagram
+* Component diagram
+* Deployment diagram
+* DFD diagrams
+* Working on the requirements document 
+
 
 # WEEK 9
 
