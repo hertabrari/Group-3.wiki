@@ -4,21 +4,18 @@ During this week we had to finalise our work and I had to make quite a few chang
 
 # WEEk 9
 
-During week 9 we continued with the coding part, specifically the back-end with PHP alongside Joni. There was also a need to do some changes to diagrams that I had done previously
+During week 9 I focused on the coding part only. Using PHP I had to work on all the pages such as the sign up, sign in and each of the dashboards for all the users of our web app. This was a long process since 
 
 # WEEK 8
 
-This week I had to do some changes to the class diagrams and together with the other members we started working on the code. Me, Adri and Herta also had to do the Component, Deployment and DFD diagrams that were left undone by other members.
+This week I had to do some changes to the class diagrams that I made the previous week and together with the other members we started working on the code. Particularly I worked on the back-end using PHP and created our database and filled it with some information. The were also some changes that I made to the database that was previously created. I also worked on the Deployment(alongside Adri)  and Component diagram as these were the last few diagrams. In addition there was also some unfinished work regarding DFD since the members who had been assigned it didn't do their work. Me and Adri had to start working with these diagrams.
 
 # WEEK 7
 
-During week I worked on making the Class diagram. It was a lengthy process but it was a very crucial part of our project. In addition I also made the object diagram. I had to start by creating all the user classes and what information will they hold, the functions that each class will have and how these classes will interact with each other and the relationship that they have.
+During week I worked on making the Class diagram. It was a lengthy process but it was a very crucial part of our project. In addition I also made the object diagram. I had to start by creating all the user classes and what information will they hold, the functions that each class will have and how these classes will interact with each other and the relationships that they have. This diagram and the object diagram painted a clearer picture regarding what our project would look like.
 
 
-# WEEK 6
-
-Midterm week
-
+# WMIDTERM WEEK
 
 # WEEK 5
 
