@@ -12,7 +12,7 @@ This week I had to do some changes to the class diagrams and together with the o
 
 # WEEK 7
 
-During week I worked on making the Class diagram. It was a lengthy process but it was a very crucial part of our project. In addition I also made the object diagram.
+During week I worked on making the Class diagram. It was a lengthy process but it was a very crucial part of our project. In addition I also made the object diagram. I had to start by creating all the user classes and what information will they hold, the functions that each class will have and how these classes will interact with each other and the relationship that they have.
 
 
 # WEEK 6
@@ -22,16 +22,18 @@ Midterm week
 
 # WEEK 5
 
-This week I had to do the ERD for our project's database which contains a large  number of entities and attributes and I had to figure out a way to make this large set of attributes as presentable, functional and efficient as possible. In addition I also did the Relational Schema.
+This week I had to do the ERD for our project's database which contains a large  number of entities and attributes and I had to figure out a way to make this large set of attributes as presentable, functional and efficient as possible. In addition I also did the Relational Schema. 
+
+In addition I also finished with writing 25 use case scenarios that hold detailed information about our web app and how the users will interact with it.
 
 # WEEK 4
 
-During week 4 I had to do the sketches for the whole web app. During this process I had to think about all the aspects of our project and think of a well planned architecture that was also very efficient to the user. I also had to start working on our ERD 
+During week 4 I had to do the sketches for the whole web app. During this process I had to think about all the aspects of our project and think of a well planned architecture that was also very efficient to the user. In total there were 12 sketches that hold detailed information about our web app. I also had to start working on the ERD of our project and think about all the entities and attributes and the way they will communicate with each other.
 
 
 # WEEK 3
 
-After learning during our lectures for different diagrams and how to create use cases I had to complete the UC Table which ended up being almost 12 pages of documentation but there are still some changes to be made. We continued our discussion regarding the project requirements and I participated by giving my input and ideas on what we can add to our project to make it better. All these changes are and will be reflected on my UC table. 
+After learning during our lectures for different diagrams and how to create use cases I had to complete the UC diagaram and the extended UC Table which ended up being almost 12 pages of documentation but there are still some changes to be made. We continued our discussion regarding the project requirements and I participated by giving my input and ideas on what we can add to our project to make it better. All these changes are and will be reflected on my UC table. 
 During the creation of the UC table I got to familiarise with different concepts such as Actors, Dependencies e.t.c 
 
 # WEEK 2
@@ -39,7 +41,7 @@ During the creation of the UC table I got to familiarise with different concepts
 During the second week I got assigned my role and I also got more familiarised with the gitHub page. 
 In addition I participated in the discussion that our group made regarding the functionality of our page and we got to lay out our individual ideas. 
 Later on during the week I had to make out first draft of the Use Case Diagrams for our system and how different users such as the students, bus drivers, staff members, guest e.t.c were going to use the website. During this process there were some uncertainties left to be resolved on the upcoming weeks.
-Continuing our discussion we also decided on using Python/Django framework for our back-end and HTML5, CSS3, Javascript and frameworks such as Bootstrap or jQuery for the client side of the application. SQLite will be used as Database Management System.
+Continuing our discussion we also decided on using PHP and MySQL technologies  for our back-end and HTML5, CSS3, Javascript and frameworks such as Bootstrap or jQuery for the client side of the application. 
 
 # WEEK 1
 
