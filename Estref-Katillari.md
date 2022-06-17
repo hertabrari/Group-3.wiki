@@ -1,8 +1,8 @@
-#WEEK 10
+# WEEK 10
 
 During this week we had to finalise our work and I had to make quite a few changes to the requirements document because there were some mistakes done and some work left undone by other members.
 
-#Week 9
+# WEEk 9
 
 During week 9 we continued with the coding part, specifically the back-end with PHP alongside Joni. There was also a need to do some changes to diagrams that I had done previously
 
