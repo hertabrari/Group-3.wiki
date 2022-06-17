@@ -1,10 +1,18 @@
+#WEEK 10
+
+During this week we had to finalise our work and I had to make quite a few changes to the requirements document because there were some mistakes done and some work left undone by other members.
+
+#Week 9
+
+During week 9 we continued with the coding part, specifically the back-end with PHP alongside Joni. There was also a need to do some changes to diagrams that I had done previously
+
 # WEEK 8
 
-I had to start working on the class diagram of our project. During the creation of the class diagrams I had to think about the structure of our project so the diagram fully reflects our idea. 
+This week I had to do some changes to the class diagrams and together with the other members we started working on the code. Me, Adri and Herta also had to do the Component, Deployment and DFD diagrams that were left undone by other members.
 
 # WEEK 7
 
-During week 7 I started working on the UI design and familiarizing with the necessary tools that I was going to work with on the latter weeks.
+During week I worked on making the Class diagram. It was a lengthy process but it was a very crucial part of our project. In addition I also made the object diagram.
 
 
 # WEEK 6
@@ -14,11 +22,11 @@ Midterm week
 
 # WEEK 5
 
-This week I had to do the ERD for our project's database which contains a large  number of entities and attributes and I had to figure out a way to make this large set of attributes as presentable, functional and efficient as possible.
+This week I had to do the ERD for our project's database which contains a large  number of entities and attributes and I had to figure out a way to make this large set of attributes as presentable, functional and efficient as possible. In addition I also did the Relational Schema.
 
 # WEEK 4
 
-During week 4 I had to do the sketches for the whole web app. During this process I had to think about all the aspects of our project and think of a well planned architecture that was also very efficient to the user.
+During week 4 I had to do the sketches for the whole web app. During this process I had to think about all the aspects of our project and think of a well planned architecture that was also very efficient to the user. I also had to start working on our ERD 
 
 
 # WEEK 3
