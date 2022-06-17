@@ -1,5 +1,11 @@
-# Week 8
+# Week 10
+During the tenth week, which is also the last week I did a full review on the Diagrams I had done, the requirements, and the Front-End of the page.
 
+# Week 9
+During the ninth week I worked on the front-end of the code using HTML, CSS, and Javascript.
+
+# Week 8
+During the 8th week I worked on the Deployment Diagrams and the Data Flow Diagrams
 
 # Week 7
 During the seventh week I continued working on the Activity Diagrams and completed what I think are the most profilic cases of activities for them. To be worked on again if something needs to be added.
