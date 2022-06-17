@@ -17,7 +17,7 @@ During the final week we had to finalise our work and I had to make quite a few 
 
 # WEEK 9
 
-During week 9 I focused on the coding part only. Using PHP I had to work on all the pages such as the sign up, sign in and each of the dashboards for all the users of our web app. This was a long process and I had to look and all the diagrams and make sure that they were reflected on our code.
+During week 9 I focused on the coding part only. Using PHP I had to work on all the pages such as the sign up, sign in and each of the dashboards for all the users of our web app. This was a long process and I had to look and all the diagrams and make sure that they were reflected on our code. While Herta and Adri were finishing the front-end part I was working on all the subpages.
 
 # WEEK 8
 
