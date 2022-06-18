@@ -1,3 +1,12 @@
+# WEEK 10
+
+All this week I gathered all the materials of the group like Requirements, Diagrams etc., and formatted in the Final specifications document. I tried to match as much as possible the given format since it was a little bit messy while adding new content. And with this, I finished my work and contribution in my group ;)
+
+
+# WEEK 9
+
+In these last days of the project, I did some changes in coding part with Estref, more specifically in the Student functionalities. The final touches will be completed in the next week. After doing so, I started to do the Specification document as the given format was provided. The plan for next days is to finish the whole program and write the Final Specification document.
+
 # WEEK 8
 
 For this week I worked with collaboration diagrams. To draw and struct them, it wasn't that hard because I did the sequence diagrams in the previous weeks. Since I had experience with sequence diagrams, this was just a new representation. So, I translated them into collaboration diagrams. In my next week I will start fixing some diagrams in order to provide a better documentation for the coding part. So this is what I plan to do for the upcoming week.
